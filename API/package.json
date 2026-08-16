@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@chix/flow": "^2.7.3",
+    "@fbpx/flow": "^2.15.0",
     "chai": "^4.1.2"
   }
 }

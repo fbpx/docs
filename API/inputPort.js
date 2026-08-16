@@ -1,6 +1,6 @@
 const expect = require('chai').expect
 
-const InputPort = require('@chix/flow').InputPort
+const InputPort = require('@fbpx/flow').InputPort
 
 const inPort = new InputPort({
   name: 'in',

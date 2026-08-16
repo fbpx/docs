@@ -2,13 +2,13 @@
 title: FBPX
 ---
 
-FBPX is the main command line program for Chiχ​.
-
+FBPX is the main command line program of the FBPX ecosystem.
 
 The following commands are available:
 
 - [login](/docs/fbpx/login)
 - [run](/docs/fbpx/run)
+- [serve](/docs/fbpx/serve)
 - [graph](/docs/fbpx/graph)
 - [input](/docs/fbpx/input)
 - [deps](/docs/fbpx/deps)
@@ -20,33 +20,40 @@ The following commands are available:
 - [browserify](/docs/fbpx/browserify)
 - [deploy](/docs/fbpx/deploy)
 
+Other actions are available through `runtime`, `flowhub`, `cert`, and `config`.
+
 
 ```
- fbpx --help
+ $ fbpx --help
 
   Usage: fbpx [options] [file ...]
 
   Options:
 
-    -V, --version                     output the version number
-    -v, --verbose                     verbose output
-    -C, --nocache                     do not read/write cache
-    -P, --purge                       purge cache file
-    -l, --log [level]                 log [level]
-    -h, --help                        output usage information
+    -v, --verbose        verbose output
+    -C, --nocache        do not read/write cache
+    -P, --purge          purge cache file
+    -l, --log [level]    log [level]
+    -V, --version        output the version number
+    -h, --help           output usage information
 
   Commands:
 
-    run|r [options] [filename]        Run graph
-    graph|g [options] [filename]      Show Graph
-    input [options]                   Show input data
-    login                             Login to api.fbpx.io to set token
-    deps [options]                    Show dependencies
-    deploy                            Deploy nodes to api.
-    tokens [options]                  Debug lexer tokens
-    list|info [options]               List available nodes
-    compile [options]                 Compile nodes
-    convert|c [options]               Convert file
-    install|i [options]               Load node definitions & install requirements
-    browserify|brsf [options] [file]  Create a browserified bundle
+    run|r [file]            Run graph
+    graph|g [file]          Show Graph
+    input                   Show input data
+    login                   Login to api.fbpx.io to set token
+    deps                    Show dependencies
+    deploy                  Deploy nodes to api.
+    tokens                  Debug lexer tokens
+    list|info               List available nodes
+    compile                 Compile nodes
+    convert|c [file]        Convert file
+    install|i [file]        Load node definitions & install requirements
+    browserify|brsf [file]  Create a browserified bundle
+    flowhub                 Interact with flowhub
+    runtime                 Manage registered runtimes
+    cert                    Create and list SSL certificates
+    config                  Show configuration
+    serve [file]            Start an FBPX runtime
 ```

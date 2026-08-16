@@ -19,7 +19,7 @@ This will have deployed the latest code which is then accessible through the api
 
 The git backed storage will have tagged a new release automatically.
 
-Deployed nodes will be accessible from flow files by there provider url:
+Deployed nodes will be accessible from flow files by their provider url:
 
 e.g.
 ```

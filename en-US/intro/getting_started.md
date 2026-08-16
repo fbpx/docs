@@ -93,7 +93,7 @@ Hello World!
 
 In order to create something more interesting let's add some more nodes.
 
-Chiχ is all about utilizing the fast amount of javascript packages already available on the internet.
+FBPX is all about utilizing the vast amount of JavaScript packages already available on the internet.
 
 It's main concept is not to write code, but using existing functionality and wrapping it in such a way the packages can be composed into graphs.
 

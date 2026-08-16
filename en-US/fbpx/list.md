@@ -44,7 +44,4 @@ $ fbpx list | more
 
 ```
 
-It's also possible to only search by provider, or directly target a specific node:
-```
-
-```
+It's also possible to only search by provider, or directly target a specific node.

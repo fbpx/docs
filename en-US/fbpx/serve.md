@@ -15,10 +15,10 @@ $ fbpx serve --help
 
   Options:
 
-    -t, --type [name]                 Runtime type chix, noflo-nodejs (default: chix-nodejs)
+    -t, --type [name]                 Runtime type fbpx, noflo-nodejs (default: fbpx-nodejs)
     -c, --cache                       cache components
     -x, --compat                      stay compatible with noflo format
-    -p, --proxy                       expose /proxy to proxy requests to e.g. a browser
+    -y, --proxy                       expose /proxy to proxy requests to e.g. a browser
     -r, --proxy-server [runtime-url]  proxy nodejs runtime
     -s, --secure                      secure wss or ws
     -n, --start                       start graph immediately (now)
@@ -48,6 +48,6 @@ When a the runtime is up and running, the graphs of the runtime can be connected
 
 Currently these are
  - fbpx cli using the `runtime` action
- - https://chix.io
+ - https://fbpx.io
  - https://app.flowhub.com
 
