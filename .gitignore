@@ -1,2 +1,5 @@
 *.swp
 node_modules/
+
+# macOS AppleDouble metadata (created when copying to a non-APFS volume)
+._*
