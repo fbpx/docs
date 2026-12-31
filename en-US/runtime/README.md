@@ -2,48 +2,24 @@
 title: FBPX Runtime
 ---
 
-Runtime to be used with the noflo fbp protocol:
+`fbpx-server` runs FBPX flows over the [FBP protocol](http://noflojs.org/documentation/protocol/) (WebSocket, browser proxy, or standalone).
 
-http://noflojs.org/documentation/protocol/
-
-Installation:
-
-```
-npm install
+```bash
+fbpx-server [options] <file ...>
 ```
 
-Test:
-```
-npm test
-```
-
-Usage:
-```
- Usage: fbpx-server [options] <file ...>
-
-  Options:
-
-    -h, --help                  output usage information
-    -V, --version               output the version number
-    -t, --type [name]           Runtime type fbpx, noflo-nodejs (default: fbpx-nodejs)
-    -c, --cache                 cache components
-    -x, --compat                stay compatible with noflo format
-    -p, --proxy                 expose /proxy to proxy requests to e.g. a browser
-    -r, --proxy-server [url]    proxy nodejs runtime
-    -s, --secure                secure wss or ws
-    -S, --secret                secret to be send with each request to the runtime
-    -n, --start                 start graph immediately (now)
-    -u, --uppercase             force ports uppercase
-    -h, --host [name]           hostname
-    -p, --port [name]           port
-    -I, --no-ids                do not use uuids
-    -b, --bail                  bail on errors
-    -i, --interface [name]      choose a webserver interface
-    -l, --loader [loader]       loader `remote` or `npm` (default: npm)
-    -L, --loglevel [level]      Log level
-    -f, --flowhub               ping flowhub
-    -v, --verbose               verbose output
-    -C, --create-cert           Create SSL certificate for websocket host.
-```
-
-
+| Flag | Description |
+| --- | --- |
+| `-t, --type [name]` | Runtime type: `fbpx` or `noflo-nodejs` |
+| `-l, --loader [loader]` | Node loader: `remote` or `npm` (default: `npm`) |
+| `-h, --host [name]` | Bind hostname |
+| `-p, --port [name]` | Listen port |
+| `-s, --secure` | Use `wss` instead of `ws` |
+| `-S, --secret` | Shared secret required on requests |
+| `-n, --start` | Start the graph immediately |
+| `-c, --cache` | Cache loaded components |
+| `-x, --compat` | NoFlo compatibility mode |
+| `-p, --proxy` / `-r, --proxy-server [url]` | Proxy browser runtimes |
+| `-b, --bail` | Exit on errors |
+| `-L, --loglevel [level]` / `-v, --verbose` | Logging verbosity |
+| `-C, --create-cert` | Generate TLS certificate for WebSocket host |

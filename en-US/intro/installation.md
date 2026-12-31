@@ -2,44 +2,25 @@
 title: Installation
 ---
 
-The main command line tool for FBPX is `fbpx`, you can install it using npm.
+Install the FBPX CLI globally:
 
-
+```bash
+npm i -g @fbpx/cli
 ```
-$ npm i @fbpx/cli -g
+
+Verify the install and see available commands:
+
+```bash
+fbpx --help
 ```
 
-```
-$ fbpx --help
+Common commands:
 
-  Usage: fbpx [options] [file ...]
+- `fbpx run <file>` — execute a `.fbp` flow
+- `fbpx convert <file> --yaml|--json` — validate and inspect a parsed graph
+- `fbpx graph <file>` — emit DOT graph output
+- `fbpx install <file>` — install node npm dependencies
+- `fbpx compile` / `fbpx deploy` — bundle and publish a node project
+- `fbpx serve <file>` — start an FBPX runtime
 
-  Options:
-
-    -v, --verbose        verbose output
-    -C, --nocache        do not read/write cache
-    -P, --purge          purge cache file
-    -l, --log [level]    log [level]
-    -V, --version        output the version number
-    -h, --help           output usage information
-
-  Commands:
-
-    run|r [file]            Run graph
-    graph|g [file]          Show Graph
-    input                   Show input data
-    login                   Login to api.fbpx.io to set token
-    deps                    Show dependencies
-    deploy                  Deploy nodes to api.
-    tokens                  Debug lexer tokens
-    list|info               List available nodes
-    compile                 Compile nodes
-    convert|c [file]        Convert file
-    install|i [file]        Load node definitions & install requirements
-    browserify|brsf [file]  Create a browserified bundle
-    flowhub                 Interact with flowhub
-    runtime                 Manage registered runtimes
-    cert                    Create and list SSL certificates
-    config                  Show configuration
-    serve [file]            Start an FBPX runtime
-```
+See the [CLI Reference](/docs/fbpx) for full flags and subcommands.

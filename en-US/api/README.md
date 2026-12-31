@@ -2,16 +2,24 @@
 title: API
 ---
 
-The API reference covers the `@fbpx/flow` runtime, which is the engine that executes FBPX flows. It documents the core data structures that make up a running graph.
+`@fbpx/flow` executes FBPX graphs. All packages are ESM:
 
-- [Node](/docs/api/node) — defining node functionality
-- [Port](/docs/api/port) — input and output ports, the port schema, and port events
-- [Packet](/docs/api/packet) — the unit of data that flows through a graph
-- [Link](/docs/api/link) — connections between nodes
-- [Flow](/docs/api/flow) — the runtime representation of a graph
-
-The runtime is available from npm as `@fbpx/flow`:
-
+```ts
+import {
+  Flow,
+  Link,
+  Packet,
+  InputPort,
+  OutputPort,
+  MemoryStorageAdapter,
+} from '@fbpx/flow'
 ```
-const {Flow, Link, Packet, InputPort, OutputPort} = require('@fbpx/flow')
-```
+
+## Core references
+
+- [Node](/docs/api/node) — defining node behavior and sandboxes
+- [Port](/docs/api/port) — input/output ports, schemas, and events
+- [Packet](/docs/api/packet) — data flowing between nodes
+- [Link](/docs/api/link) — connections and settings
+- [Flow](/docs/api/flow) — runtime graph execution
+- [Storage & Models](/docs/api/storage) — declarative `requires`, `type: model`, adapters, and seeding

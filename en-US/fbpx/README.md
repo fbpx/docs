@@ -1,59 +1,32 @@
 ---
-title: FBPX
+title: FBPX CLI
 ---
 
-FBPX is the main command line program of the FBPX ecosystem.
+`fbpx` is the primary command-line tool for running, inspecting, packaging, and deploying flows.
 
-The following commands are available:
+## Commands
 
-- [login](/docs/fbpx/login)
-- [run](/docs/fbpx/run)
-- [serve](/docs/fbpx/serve)
-- [graph](/docs/fbpx/graph)
-- [input](/docs/fbpx/input)
-- [deps](/docs/fbpx/deps)
-- [tokens](/docs/fbpx/tokens)
-- [list/info](/docs/fbpx/list)
-- [convert](/docs/fbpx/convert)
-- [compile](/docs/fbpx/compile)
-- [install](/docs/fbpx/install)
-- [browserify](/docs/fbpx/browserify)
-- [deploy](/docs/fbpx/deploy)
+| Command | Purpose |
+| --- | --- |
+| [`run`](/docs/fbpx/run) (`r`) | Execute a `.fbp` flow |
+| [`serve`](/docs/fbpx/serve) | Start an FBPX runtime |
+| [`graph`](/docs/fbpx/graph) (`g`) | Output DOT graph (pipe to `dot -Tsvg`) |
+| [`input`](/docs/fbpx/input) | Show declared IIP inputs |
+| [`convert`](/docs/fbpx/convert) (`c`) | Validate and emit flow as YAML or JSON |
+| [`deps`](/docs/fbpx/deps) | Show node dependencies |
+| [`install`](/docs/fbpx/install) (`i`) | Load definitions and install npm deps |
+| [`compile`](/docs/fbpx/compile) | Bundle a node project into `x.json` |
+| [`deploy`](/docs/fbpx/deploy) | Publish compiled nodes to the API |
+| [`login`](/docs/fbpx/login) / [`tokens`](/docs/fbpx/tokens) | Authenticate and manage tokens |
+| [`list`](/docs/fbpx/list) (`info`) | List available nodes |
+| [`browserify`](/docs/fbpx/browserify) (`brsf`) | Build a browser bundle |
 
-Other actions are available through `runtime`, `flowhub`, `cert`, and `config`.
+Additional subcommands: `runtime`, `flowhub`, `cert`, `config`.
 
+## Global flags
 
-```
- $ fbpx --help
-
-  Usage: fbpx [options] [file ...]
-
-  Options:
-
-    -v, --verbose        verbose output
-    -C, --nocache        do not read/write cache
-    -P, --purge          purge cache file
-    -l, --log [level]    log [level]
-    -V, --version        output the version number
-    -h, --help           output usage information
-
-  Commands:
-
-    run|r [file]            Run graph
-    graph|g [file]          Show Graph
-    input                   Show input data
-    login                   Login to api.fbpx.io to set token
-    deps                    Show dependencies
-    deploy                  Deploy nodes to api.
-    tokens                  Debug lexer tokens
-    list|info               List available nodes
-    compile                 Compile nodes
-    convert|c [file]        Convert file
-    install|i [file]        Load node definitions & install requirements
-    browserify|brsf [file]  Create a browserified bundle
-    flowhub                 Interact with flowhub
-    runtime                 Manage registered runtimes
-    cert                    Create and list SSL certificates
-    config                  Show configuration
-    serve [file]            Start an FBPX runtime
-```
+- `-v, --verbose` — verbose output
+- `-C, --nocache` — bypass cache read/write
+- `-P, --purge` — purge cache file
+- `-l, --log [level]` — set log level
+- `-V, --version` / `-h, --help` — version and help
