@@ -23,3 +23,4 @@ import {
 - [Link](/docs/api/link) — connections and settings
 - [Flow](/docs/api/flow) — runtime graph execution
 - [Storage & Models](/docs/api/storage) — declarative `requires`, `type: model`, adapters, and seeding
+- [Pause, Hold & Lifecycle](/docs/api/lifecycle) — `on.hold`, `on.release`, `on.shutdown`, `step()`, and queue guardrails
